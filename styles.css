@@ -303,9 +303,6 @@ video {
     background-position: center;
     filter: brightness(80%);
 }
-.card:hover{
-    /* transform:rotate3d(); */
-}
 
 
 #card1{
@@ -502,6 +499,8 @@ video {
     display: flex;
     flex-direction: column;
 }
+
+
 
 #top-footer{
     z-index: inherit;
